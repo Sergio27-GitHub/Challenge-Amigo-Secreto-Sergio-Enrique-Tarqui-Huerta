@@ -2,6 +2,8 @@
 -
   Es una proyecto web tipo juego llamado **Amigo Secreto**. Elaborado en conjunto con Alura Latam para el programa ONE de Oracle. 
 
+  Link: https://sergio27-github.github.io/Challenge-Amigo-Secreto-Sergio-Enrique-Tarqui-Huerta/
+
   📜 Funcionalidades
   -
 - **Añadir** nombres a la lista de participantes
@@ -22,9 +24,7 @@
 
 
 
-📸 Vista Previa de la página
--
-<img width="1918" height="908" alt="image" src="https://github.com/user-attachments/assets/a9383f2c-4b98-414f-9a22-31001a2b5f7b" />
+
 
 
 📝 Elaborado por:
