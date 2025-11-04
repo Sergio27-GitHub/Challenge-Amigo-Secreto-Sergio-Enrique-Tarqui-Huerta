@@ -1,0 +1,24 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "🎁 **Amigo Secreto** -   Es una proyecto web tipo juego llamado **Amigo Secreto**. Elaborado en conjunto con Alura Latam para el programa ONE de Oracle.",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sergio27-GitHub/Challenge-Amigo-Secreto-Sergio-Enrique-Tarqui-Huerta.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sergio27-GitHub/Challenge-Amigo-Secreto-Sergio-Enrique-Tarqui-Huerta/issues"
+  },
+  "homepage": "https://github.com/Sergio27-GitHub/Challenge-Amigo-Secreto-Sergio-Enrique-Tarqui-Huerta#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}

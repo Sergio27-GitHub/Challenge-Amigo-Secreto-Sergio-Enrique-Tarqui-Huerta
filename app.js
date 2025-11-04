@@ -5,7 +5,6 @@ let amigos = []
 function agregarAmigo() {
     let input = document.getElementById('amigo');
     let nombre = input.value.trim();
-    console.log(nombre);
     // Validar que sean palabras
     const regex = /^[A-Za-zÑñÁáÉéÍíÓóÚú]+(?:[\s'-][A-Za-zÑñÁáÉéÍíÓóÚú]+)*$/;
     //Validar espacios en blanco.
@@ -46,15 +45,30 @@ function sortearAmigo() {
         return;
     }
     let indiceAleatorio = Math.floor(Math.random() * amigos.length);
-    let amigoSorteado = amigos[indiceAleatorio];   
+    let amigoSorteado = amigos[indiceAleatorio];
     document.getElementById("resultado").innerHTML = "Tu Gran amigo secreto es: " + "¡" + amigoSorteado + "!" + "🎉";
     sorteo.disabled =true;
 }
-      
+
 // Boton reiniciar juego -Limpia la lista y el resultado
 function limpiarLista() {
-    amigos = [];
-    mostrarLista();
-    document.getElementById('resultado').innerHTML = "";
-     alert('Puedes comenzar un juego nuevo');
+    amigos.length = 0; // Correcta forma de limpiar el array
+    try {
+        mostrarLista();
+        document.getElementById('resultado').innerHTML = "";
+        alert('Puedes comenzar un juego nuevo');
+    } catch (e) {
+        // En un entorno de prueba (Node.js), document no existe.
+        // No hacer nada en este caso.
+    }
+}
+
+// Exportar funciones para pruebas
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = {
+        agregarAmigo,
+        sortearAmigo,
+        limpiarLista,
+        amigos
+    };
 }
